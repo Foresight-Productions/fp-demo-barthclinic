@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Design System
+Style: quiet reception desk. One question, one number, no pressure
+  Idea: the person reading may be scared or calling for somebody else, so the page asks who the call is about and says what will happen
+  Fonts: Lora / Atkinson Hyperlegible (made for tired eyes and low vision)
+  Color strategy: Restrained. Plum ink on pale blush grey, their crimson kept for the phone number, apricot marks days on the week chart
+  Palette (OKLCH): paper oklch(0.968 0.008 350) | plum oklch(0.29 0.06 350) | crimson oklch(0.43 0.16 18) | apricot oklch(0.87 0.07 62) | dusk oklch(0.91 0.02 345)
+  Centerpiece: who-is-it-about question with plain answers, then a week chart showing which days each program meets
+  Motion: the answer fades in when the question changes. Nothing else moves
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barth Clinic | Outpatient Addiction Treatment · Yakima and Kennewick, WA</title>
+<meta name="description" content="Family owned outpatient treatment for alcohol and drug addiction in Yakima and Kennewick. Assessments, intensive outpatient and family help. Call toll free 1-877-457-5657.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-barthclinic/">
+<meta property="og:title" content="Barth Clinic | Outpatient Addiction Treatment · Yakima and Kennewick, WA">
+<meta property="og:description" content="Who are you calling about? Family owned outpatient treatment for alcohol and drug addiction. Call toll free 1-877-457-5657.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-barthclinic/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words: Who are you calling about? Barth Clinic, toll free 1-877-457-5657">
+<meta property="og:site_name" content="Barth Clinic">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Barth Clinic | Outpatient Addiction Treatment · Yakima and Kennewick, WA">
+<meta name="twitter:description" content="Who are you calling about? Family owned outpatient treatment for alcohol and drug addiction. Call toll free 1-877-457-5657.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-barthclinic/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Lora:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Barth Clinic", "url": "https://www.barthclinic.com/", "telephone": "+1-877-457-5657", "foundingDate": "1990", "slogan": "Dedicated to Hope, Healing and Recovery.", "address": {"@type": "PostalAddress", "streetAddress": "201 E. Lincoln, Suite 100", "addressLocality": "Yakima", "addressRegion": "WA", "postalCode": "98901", "addressCountry": "US"}, "department": {"@type": "MedicalClinic", "name": "Barth Clinic Kennewick", "telephone": "+1-509-221-1887", "address": {"@type": "PostalAddress", "streetAddress": "7035 W. Clearwater Ave. Suite 220", "addressLocality": "Kennewick", "addressRegion": "WA", "addressCountry": "US"}}, "sameAs": ["http://www.facebook.com/BarthClinic/"]}</script>
+<link rel="icon" href="assets/star.webp">
+<style>
+:root{--p:oklch(0.968 0.008 350);--i:oklch(0.29 0.06 350);--c:oklch(0.43 0.16 18);--a:oklch(0.87 0.07 62);--u:oklch(0.91 0.02 345);--mu:oklch(0.43 0.045 350);--pad:clamp(1.2rem,6vw,6.5rem);--d:Lora,serif}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{font:400 1.14rem/1.62 'Atkinson Hyperlegible',sans-serif;color:var(--i);background:var(--p)}
+::selection{background:var(--a);color:var(--i)}
+img{display:block;max-width:100%;height:auto}a{color:inherit}ul{list-style:none;padding:0}
+:focus-visible{outline:3px solid var(--c);outline-offset:4px;border-radius:4px}
+h1,h2,h3{font-family:var(--d);line-height:1.16;text-wrap:balance;font-weight:600;letter-spacing:-.012em}
+h2{font-size:clamp(1.9rem,3.6vw,3rem)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.7rem 1.6rem;background:var(--c);color:var(--p);font-weight:700;font-size:1.12rem;font-family:inherit;text-decoration:none;border:0;border-radius:10px;cursor:pointer;transition:background .2s}.btn:hover{background:var(--i)}
+.tx{font-weight:700;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
+#nav{position:sticky;top:0;z-index:50;background:var(--p);display:flex;align-items:center;gap:clamp(1rem,2.4vw,2.2rem);padding:.6rem var(--pad);border-bottom:1px solid oklch(0.29 0.06 350/.16)}
+.brand{margin-right:auto;display:flex;align-items:center;gap:.65rem;min-height:52px;text-decoration:none;font:600 1.4rem/1 var(--d);white-space:nowrap}.brand img{width:44px}
+.nav-links{display:flex;gap:clamp(1rem,2.4vw,2.2rem)}.nav-links a{display:flex;align-items:center;min-height:44px;text-decoration:none;white-space:nowrap}.nav-links a:hover{color:var(--c);text-decoration:underline;text-underline-offset:6px}.nav-links .only{display:none}
+.navcall{display:flex;align-items:center;gap:.5rem;min-height:46px;padding:0 1.1rem;background:var(--c);color:var(--p);border-radius:10px;font-weight:700;text-decoration:none;white-space:nowrap}.navcall:hover{background:var(--i)}
+.nav-toggle{display:none;flex:none;width:48px;height:46px;background:none;border:2px solid currentColor;border-radius:10px;color:inherit;position:relative;z-index:2;cursor:pointer}
+.nav-toggle i{position:absolute;left:11px;right:11px;height:2px;background:currentColor;transition:transform .25s,top .25s}.nav-toggle i:first-child{top:15px}.nav-toggle i:last-child{top:25px}.open .nav-toggle i{top:20px}.open .nav-toggle i:first-child{transform:rotate(45deg)}.open .nav-toggle i:last-child{transform:rotate(-45deg)}
+
+.hero{padding:clamp(2.4rem,5vw,4.6rem) var(--pad) clamp(3rem,6vw,5rem);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+h1{font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:1.06}
+.hero .in{font-size:1.22rem;max-width:37ch;margin:1.3rem 0 2rem}
+.num{display:block;width:fit-content;text-decoration:none;color:var(--c);font:700 clamp(2.05rem,4.9vw,4.3rem)/1.1 var(--d);font-variant-numeric:lining-nums;letter-spacing:-.02em;white-space:nowrap;padding:.4rem 0}.num:hover{text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:3px}
+.toll{max-width:36ch}
+.ask{background:var(--u);border-radius:18px;padding:clamp(1.3rem,2.6vw,2.2rem)}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
+.who button{min-height:60px;padding:.5rem .8rem;font:700 1.12rem/1.2 'Atkinson Hyperlegible',sans-serif;background:var(--p);color:var(--i);border:2px solid oklch(0.29 0.06 350/.28);border-radius:10px;cursor:pointer;transition:background .2s}
+.who button:hover{border-color:var(--i)}.who button[aria-pressed=true]{background:var(--i);color:var(--p);border-color:var(--i)}
+.ans{padding-top:1.5rem;min-height:14.6rem}.ans h2{font-size:1.65rem;margin-bottom:.6rem}.ans p+p{margin-top:.8rem}
+@keyframes f{from{opacity:.2}to{opacity:1}}.ans.go>*{animation:f .5s ease-out both}
+
+.us{background:var(--i);color:var(--p);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center}
+.us img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.us div{padding:clamp(2.4rem,5vw,4.5rem) var(--pad) clamp(2.4rem,5vw,4.5rem) clamp(1.6rem,4vw,4rem)}
+.us h2{margin-bottom:1rem}.us p+p{margin-top:.9rem}
+
+.week{padding:clamp(4rem,8vw,7rem) var(--pad)}
+.week>p{max-width:56ch;margin:1rem 0 2.2rem}
+.rows li{display:grid;grid-template-columns:minmax(0,1.25fr) 10.5rem minmax(0,1.15fr);gap:.8rem clamp(1.4rem,3vw,3rem);align-items:center;padding:1.35rem 0;border-top:1px solid oklch(0.29 0.06 350/.22)}
+.rows li:last-child{border-bottom:1px solid oklch(0.29 0.06 350/.22)}
+.rows h3{font-size:1.42rem}.nm p{color:var(--mu);line-height:1.45;max-width:46ch}.len{line-height:1.3}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.days span{height:48px;border-radius:8px;border:1.5px solid oklch(0.29 0.06 350/.2);display:grid;place-items:center;color:var(--mu)}.days i{font-style:normal}.days .on{background:var(--a);border-color:var(--a);color:var(--i);font-weight:700}
+.t{font-size:1.05rem;margin-top:.35rem}.one{background:var(--a);border-radius:8px;min-height:48px;display:flex;align-items:center;padding:.4rem 1rem;font-weight:700;line-height:1.3}
+.week .ft{font-size:1.05rem;margin:1.3rem 0 0;color:var(--mu)}
+.also{margin-top:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:1fr 1fr;gap:1.4rem clamp(2rem,5vw,5rem)}.also h3{font-size:1.42rem;margin-bottom:.35rem}
+
+.pay{background:var(--a);padding:clamp(3.4rem,7vw,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.8rem,5vw,5rem);align-items:center}
+.pay p{margin:1rem 0 .5rem;max-width:40ch}
+.ins{columns:2;column-gap:2.5rem;font:600 clamp(1.1rem,1.6vw,1.35rem)/1.35 var(--d)}.ins li{break-inside:avoid;padding:.48rem 0;border-bottom:1px solid oklch(0.29 0.06 350/.28)}
+
+.more{padding:clamp(4rem,8vw,7rem) var(--pad);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2.4rem,6vw,6rem)}
+.more h2{margin-bottom:1rem}.free{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}.free li{background:var(--u);border-radius:8px;padding:.5rem 1rem;font-weight:700}
+.more h3{font-size:1.75rem;margin-bottom:.6rem}
+
+.fam{background:var(--u);padding:clamp(3.6rem,7vw,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.fam img{width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:top}.fam figcaption{margin-top:.7rem;line-height:1.4}
+.fam p{max-width:58ch;margin-top:1rem}
+
+.find{padding:clamp(4rem,8vw,7rem) var(--pad);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2.4rem,6vw,6rem);align-items:start}
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2rem;margin-top:1.6rem}.loc h3{font-size:1.6rem}.loc address{font-style:normal;margin:.3rem 0}.loc .tx{font-size:1.2rem;color:var(--c)}
+.find figure{margin-top:1.8rem}.find figure img{border-radius:18px;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 60%}.find figcaption{margin-top:.6rem;color:var(--mu)}
+.other{margin-top:1.4rem;max-width:52ch}
+form{background:var(--i);color:var(--p);border-radius:18px;padding:clamp(1.5rem,3vw,2.5rem)}form h3{font-size:1.75rem}form>p{margin:.5rem 0 1.4rem}
+label{display:block;font-weight:700;margin-bottom:.35rem}
+input,textarea{width:100%;min-height:52px;padding:.7rem .95rem;background:oklch(0.35 0.06 350);color:var(--p);border:1.5px solid oklch(0.68 0.05 350);border-radius:10px;font:inherit;margin-bottom:1.1rem}textarea{min-height:110px;resize:vertical;display:block}
+form .btn{background:var(--a);color:var(--i)}form .btn:hover{background:var(--p)}form :focus-visible{outline-color:var(--a)}
+form .note{margin:1rem 0 0;font-weight:700}
+.now{background:var(--c);color:var(--p);padding:1.2rem var(--pad);text-align:center;font-size:1.12rem}.now a{font-weight:700;display:inline-block;padding:.6rem .1rem;text-underline-offset:4px}.now :focus-visible{outline-color:var(--p)}
+footer{padding:1.5rem var(--pad) 2rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem 2rem}.fn{display:flex;flex-wrap:wrap;gap:0 1.6rem}.fn a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+
+@media(max-width:1180px){.us{grid-template-columns:1fr}.us img{min-height:0}.us div{padding-left:var(--pad)}}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}.ans{min-height:0}.rows li{grid-template-columns:1fr auto}.wk{grid-column:1/-1}.navcall span{display:none}}
+@media(max-width:768px){
+.nav-toggle{display:block}#nav{gap:.7rem}.navcall{padding:0 .85rem}
+.nav-links{display:none;position:fixed;inset:0;z-index:1;background:var(--p);flex-direction:column;justify-content:center;gap:.2rem;padding:5rem var(--pad) 2rem;font:600 2rem/1.15 var(--d)}.open .nav-links{display:flex}.nav-links a{min-height:62px}.nav-links .only{display:block;font:400 1.12rem/1.5 'Atkinson Hyperlegible',sans-serif;margin-top:1.4rem}.nav-links .only a{color:var(--c);font:700 1.8rem/1.2 var(--d);font-variant-numeric:lining-nums}
+.open .brand,.open .navcall{visibility:hidden}
+.hero{padding-top:1.7rem;gap:1.6rem}.hero .in{margin:.9rem 0 1rem;font-size:1.14rem}.num{font-size:clamp(2.2rem,12.4vw,4.4rem)}
+.pay,.more,.fam,.find,.also{grid-template-columns:1fr}.fam figure{max-width:320px}}
+@media(max-width:480px){.rows li{grid-template-columns:1fr;gap:.55rem}.loc{grid-template-columns:1fr}.ins{column-gap:1.3rem;font-size:1.05rem}.who button{font-size:1.06rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Main"><a class="brand" href="#top"><img src="assets/star.webp" width="431" height="392" alt="">Barth Clinic</a>
+<ul class="nav-links"><li><a href="#week">Programs</a></li><li><a href="#pay">Insurance</a></li><li><a href="#family">Our family</a></li><li><a href="#find">Locations</a></li><li class="only">Toll free, open 7 days a week<br><a href="tel:+18774575657">1-877-457-5657</a></li></ul>
+<a class="navcall" href="tel:+18774575657" aria-label="Call toll free 1-877-457-5657"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.600 1.700a12 12 0 0 0 5.900 5.900L16 13l5 2v4a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200A2 2 0 0 1 5 3z"/></svg><span>1-877-457-5657</span></a>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button></nav>
+<main id="top">
+<section class="hero"><div><h1>Who are you calling about?</h1><p class="in">Barth Clinic is outpatient treatment for alcohol and drug addiction, in Yakima and Kennewick. Family owned and operated since 1991.</p><a class="num" href="tel:+18774575657">1-877-457-5657</a><p class="toll">Toll free. We are open 7 days a week.</p></div>
+<div class="ask"><div class="who" role="group" aria-label="Who are you calling about?"><button type="button" aria-pressed="true">Myself</button><button type="button" aria-pressed="false">Someone I love</button><button type="button" aria-pressed="false">A court matter</button><button type="button" aria-pressed="false">An employee</button></div>
+<div class="ans" id="ans" aria-live="polite"><h2>Ask for an assessment.</h2><p>Most take approximately 90 minutes. There is an interview, some written testing, and a look at any records that matter.</p><p>Then we help you into the program that fits, here or at another certified program.</p></div></div></section>
+<section class="us"><img src="assets/staff.webp" width="1600" height="864" alt="About twenty Barth Clinic staff members sitting and standing together outside their building"><div><h2>Treatment with dignity and respect.</h2><p>“At Barth Clinic, we believe that everyone deserves to be treated with dignity and respect.”</p><p>These are people who work here. Counselors, coordinators, and the ones at the front desk.</p></div></section>
+<section class="week" id="week"><h2>What a week looks like.</h2><p>You live at home and come in for sessions. How often depends on the program, and an assessment is how we work out which one.</p><ul class="rows"><li><div class="nm"><h3>Intensive Outpatient</h3><p>The structured program, traditionally offered Monday through Thursday.</p></div><b class="len">9 to 12 weeks</b><div class="wk"><div class="days" role="img" aria-label="Meets Monday through Thursday"><span class="on"><i>M</i></span><span class="on"><i>T</i></span><span class="on"><i>W</i></span><span class="on"><i>T</i></span><span class=""><i>F</i></span><span class=""><i>S</i></span><span class=""><i>S</i></span></div><p class="t">2 hours 15 minutes each day</p></div></li><li><div class="nm"><h3>Intensive Outpatient, early</h3><p>Early morning sessions*.</p></div><b class="len">Ask us</b><div class="wk"><div class="days" role="img" aria-label="Meets Monday through Friday"><span class="on"><i>M</i></span><span class="on"><i>T</i></span><span class="on"><i>W</i></span><span class="on"><i>T</i></span><span class="on"><i>F</i></span><span class=""><i>S</i></span><span class=""><i>S</i></span></div><p class="t">Early mornings</p></div></li><li><div class="nm"><h3>Intensive Outpatient, weekends</h3><p>For people whose week is already full*.</p></div><b class="len">Ask us</b><div class="wk"><div class="days" role="img" aria-label="Meets Friday, Saturday and Sunday"><span class=""><i>M</i></span><span class=""><i>T</i></span><span class=""><i>W</i></span><span class=""><i>T</i></span><span class="on"><i>F</i></span><span class="on"><i>S</i></span><span class="on"><i>S</i></span></div><p class="t">3 hours each day</p></div></li><li><div class="nm"><h3>Discovery</h3><p>Weekly group, plus one session of Alcohol Drug Information School and one or more individual counseling sessions.</p></div><b class="len">12 to 26 weeks</b><div class="wk"><div class="one">One group a week</div></div></li><li><div class="nm"><h3>Weekly Continuing Care</h3><p>For people who have completed an intensive program.</p></div><b class="len">Based on your needs</b><div class="wk"><div class="one">One group a week, an hour and a half</div></div></li><li><div class="nm"><h3>Alcohol Drug Information School</h3><p>Also called ADIS. Decision making, laws and consequences, and a plan for change.</p></div><b class="len">8 to 12 hours in all</b><div class="wk"><div class="one">A structured class, not a weekly group</div></div></li></ul><p class="ft">*Some programs may not be available in all areas. Call and we will tell you what is open near you.</p>
+<div class="also"><div><h3>For court and deferred prosecution</h3><p>We offer Monthly Monitor sessions, which are not therapy sessions. Our Safety Services division handles electronic home monitoring, alcohol monitoring and urine drug screening.</p></div><div><h3>Paperwork before you come in</h3><p>Forms for adult assessments, youth assessments and ADIS are ready to print.</p><a class="tx" href="https://www.barthclinic.com/resources">Get the forms</a></div></div></section>
+<section class="pay" id="pay"><div><h2>Most insurance covers this, including Medicaid.</h2><p>We are a preferred provider for most insurance companies, including the ones here and many more. Not on the list? Call and ask.</p><a class="tx" href="tel:+18774575657">1-877-457-5657</a></div><ul class="ins"><li>Premera</li><li>Coordinated Care</li><li>Kaiser</li><li>Molina</li><li>Aetna</li><li>Regence Blue Shield</li><li>Amerigroup</li><li>HMA</li><li>Healthcomp</li><li>Lifewise</li><li>Ambetter</li><li>First Choice</li><li>Community Health Plan of Washington</li><li>Cigna</li><li>Blue Cross Blue Shield</li></ul></section>
+<section class="more"><div><h2>Help with the rest of life, at no cost.</h2><p>Our Evelyn Ann Center is dedicated to wellness. It helps with:</p><ul class="free"><li>Housing</li><li>Clothing</li><li>Hygiene products</li><li>Resume building</li><li>Internet navigation</li><li>Community resources</li><li>Tutoring classes</li></ul></div><div><h3>Harrison Hall</h3><p>Opened in 2022 as a place for all 12 Step programs to meet, 7 days a week.</p><h3 style="margin-top:1.8rem">Family sessions</h3><p>Addiction reaches the whole house. We offer family sessions and family counseling along with individual and group therapy.</p></div></section>
+<section class="fam" id="family"><figure><img src="assets/meagan.webp" width="429" height="640" loading="lazy" alt="Meagan Takamori, smiling, in a grey Barth shirt"><figcaption><b>Meagan Takamori</b><br>Owner and Administrator</figcaption></figure><div><h2>Three generations of the Barth family.</h2><p>Harry and Gwen Barth founded the clinic in 1990 and opened the first one in January 1991. Their family has run it ever since.</p><p>Jim Barth came next. His daughter Meagan started at the front desk as a receptionist in 2011, became a Substance Use Disorder Professional, then Clinical Director, and took over as owner in 2024.</p></div></section>
+<section class="find" id="find"><div><h2>Come see us.</h2><div class="loc"><div><h3>Yakima</h3><address>201 E. Lincoln, Suite 100<br>Yakima, WA 98901</address><a class="tx" href="tel:+15094575653">509-457-5653</a></div><div><h3>Kennewick</h3><address>7035 W. Clearwater Ave.<br>Suite 220</address><a class="tx" href="tel:+15092211887">(509) 221-1887</a></div></div><p class="other">Closer to Ellensburg or Zillah? Call toll free and ask about those offices.</p><figure><img src="assets/kennewick.webp" width="1084" height="1100" loading="lazy" alt="A two-story office building with a wide roof, a mural in the windows and the number 7035 on its sign"><figcaption>Look for this building in Kennewick. We are in Suite 220.</figcaption></figure></div>
+<form data-preview="1-877-457-5657" novalidate><h3>Rather have us call you?</h3><p>Leave a first name and a number. Please keep medical details for the phone call.</p><label for="n">First name</label><input id="n" name="name" type="text" autocomplete="given-name"><label for="t">Phone</label><input id="t" name="tel" type="tel" autocomplete="tel"><label for="e">Email, if you prefer it</label><input id="e" name="email" type="email" autocomplete="email"><label for="m">A good time to reach you</label><textarea id="m" name="message"></textarea><button class="btn">Ask for a call back</button><p class="note" role="status" hidden></p><p style="margin:1.4rem 0 0">Or write to Meagan at <a href="mailto:meagantakamori@barthclinic.com" style="overflow-wrap:anywhere">meagantakamori@barthclinic.com</a></p></form></section>
+<aside class="now">In an emergency, <a href="tel:911">call 911</a>. For crisis support any time, <a href="tel:988">call or text 988</a>.</aside>
+</main>
+<footer><span>© 2026 Barth Clinic, Barth &amp; Associates</span><nav class="fn" aria-label="Footer"><a href="#week">Programs</a><a href="#pay">Insurance</a><a href="#find">Locations</a><a href="http://www.facebook.com/BarthClinic/">Facebook</a></nav></footer>
+<script>
+(()=>{const n=document.getElementById('nav'),t=n.querySelector('.nav-toggle'),l=n.querySelector('.nav-links');
+const set=o=>{n.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');document.documentElement.style.overflow=o?'hidden':''};
+t.addEventListener('click',()=>set(!n.classList.contains('open')));l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contains('open')){set(false);t.focus()}});
+matchMedia('(min-width:769px)').addEventListener('change',()=>set(false));
+const f=document.querySelector('form[data-preview]');if(f)f.addEventListener('submit',e=>{e.preventDefault();const o=f.querySelector('.note');o.hidden=false;o.textContent='This is a preview, so the form is not connected yet. Call '+f.dataset.preview+'.'})})();
+</script>
+<script>
+(()=>{const A=[['Ask for an assessment.','Most take approximately 90 minutes. There is an interview, some written testing, and a look at any records that matter.','Then we help you into the program that fits, here or at another certified program.'],
+['Ask about an intervention, or a family session.','We help families and friends plan how to talk to someone about getting care. That can mean practice sessions, an action plan, and in some cases transport to residential treatment.','You can call even if they are not ready to.'],
+['Tell us what the court asked for.','We do assessments, Alcohol Drug Information School, and Monthly Monitor sessions for deferred prosecution under RCW 10.05.','Have your paperwork nearby when you call, if you can.'],
+['Ask about Employee Assistance Programs.','We offer evaluation, intervention and education, with referral support and professional monitoring.','For employers, we also run trainings and help with policy manuals and employee agreements.']];
+const b=[...document.querySelectorAll('.who button')],a=document.getElementById('ans');b.forEach((x,i)=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));a.classList.remove('go');void a.offsetWidth;[...a.children].forEach((e,j)=>e.textContent=A[i][j]);a.classList.add('go')})})();
+</script>
+</body></html>
